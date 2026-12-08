@@ -211,6 +211,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
+| [2256-minimum-average-difference](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -351,6 +352,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1872-stone-game-viii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1872-stone-game-viii/) | Hard |
+| [2256-minimum-average-difference](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |

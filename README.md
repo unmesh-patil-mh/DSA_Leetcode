@@ -26,6 +26,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -143,6 +144,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1872-stone-game-viii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1872-stone-game-viii/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |

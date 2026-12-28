@@ -497,6 +497,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -578,6 +579,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -751,6 +753,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -758,6 +761,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Pigeonhole Principle

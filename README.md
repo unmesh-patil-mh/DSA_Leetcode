@@ -504,6 +504,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -588,6 +589,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -744,6 +746,7 @@
 | [0061-rotate-list](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0141-linked-list-cycle](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
@@ -764,6 +767,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -773,6 +777,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |

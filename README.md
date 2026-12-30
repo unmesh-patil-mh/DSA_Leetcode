@@ -26,6 +26,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -217,6 +218,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2029-stone-game-ix/) | Medium |
 | [2043-simple-bank-system](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -303,6 +305,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -354,6 +357,7 @@
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2029-stone-game-ix](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2029-stone-game-ix/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |

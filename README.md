@@ -505,6 +505,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
@@ -594,6 +595,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -773,6 +775,7 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
@@ -785,6 +788,7 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/unmesh-patil-mh/DSA_Leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |

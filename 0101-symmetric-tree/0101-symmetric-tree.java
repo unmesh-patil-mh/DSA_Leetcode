@@ -14,35 +14,18 @@
  * }
  */
 class Solution {
-	 public boolean isSymmetric(TreeNode root) {
-		 Queue<TreeNode> queue = new LinkedList<>();
-		 queue.add(root.left);
-		 queue.add(root.right);
-		 
-		 // So we need to compare the right element and right
-		 while(!queue.isEmpty()) {
-			 TreeNode left = queue.poll();
-			 TreeNode right = queue.poll();
-			 
-			 // if Both are null then symmetry
-			 if(left == null && right == null) {
-				 continue;
-			 }
-			 
-			 if(left == null || right == null) {
-				 return false;
-			 }
-			 
-			 if(left.val != right.val) {
-				 return false;
-			 }
-			 
-			 queue.add(left.left);
-			 queue.add(right.right);
-			 queue.add(left.right);
-			 queue.add(right.left);
-		 }
-		 
-		 return true;
-	 }
+	public boolean isSymmetric(TreeNode root) {
+        if(root == null) return false;
+        return isMirror(root.left,root.right);
+    }
+
+    boolean isMirror(TreeNode left , TreeNode right){
+        if(left == null && right == null) return true;
+
+        if(left == null || right == null) return false;
+
+        if(left.val != right.val) return false;
+
+        return isMirror(left.left,right.right) && isMirror(left.right,right.left);
+    }
 }
